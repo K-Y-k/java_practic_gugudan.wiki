@@ -27,7 +27,7 @@ public class OthersOOP {
 new repository로 프로젝트 저장소 생성
 
 * 자바
--1 프로젝트 우클릭 -> team -> share project -> create 항목 체크하고 create repository 클릭으로 생성
+-1 프로젝트 우클릭 -> team -> share project -> create 항목 체크하고 create repository 클릭으로 생성\n
 -2 프로젝트 우클릭 -> team -> commit(내가 만들었던 저장소에 소스코드를 저장하는 것)에서 staged changes로 끌어당기고 첫 커밋 
 -3 프로젝트 우클릭 -> team -> push branch 'master' -> URI를 깃허브에서 만들었던 저장소로 복붙
    -> 유저 아이디, 토큰(깃허브 설정에서 토큰 가져와야함)입력 (재입력 자동하려면 store in Secure store 항목 체크)
