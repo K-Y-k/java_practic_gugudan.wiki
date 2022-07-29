@@ -45,4 +45,18 @@ new repository로 프로젝트 저장소 생성
 
 
 
+> 입력 scanner
+```
+-1 정수 입력
+Scanner input_menu = new Scanner(System.in);  
+
+int menu = input_menu.nextInt();
+
+-2 문자열 입력
+Scanner a_input = new Scanner(System.in);
+
+String a = a_input.next();
+
+```
+
 
