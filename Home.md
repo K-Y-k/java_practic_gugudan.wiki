@@ -62,16 +62,15 @@ String a = a_input.next();
 > 배열
 ```
 - 생성
-
  int menu1_result[] = new int[9];
 
 - 저장
-for(int i=0; i<menu1_result.length; i++) {  
+ for(int i=0; i<menu1_result.length; i++) {  
          menu1_result[i] = (i+1) * menu1_number99;	
-				   }
+ }
 
 - 출력
  for(int i=0; i<menu1_result.length; i++) { 
 	System.out.println(menu1_result[i]);
-				   }
+ }
 ```
