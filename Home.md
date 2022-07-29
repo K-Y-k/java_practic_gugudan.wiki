@@ -47,16 +47,31 @@ new repository로 프로젝트 저장소 생성
 
 > 입력 scanner
 ```
--1 정수 입력
+- 정수 입력
 Scanner input_menu = new Scanner(System.in);  
 
 int menu = input_menu.nextInt();
 
--2 문자열 입력
+- 문자열 입력
 Scanner a_input = new Scanner(System.in);
 
 String a = a_input.next();
 
 ```
 
+> 배열
+```
+- 생성
 
+ int menu1_result[] = new int[9];
+
+- 저장
+for(int i=0; i<menu1_result.length; i++) {  
+         menu1_result[i] = (i+1) * menu1_number99;	
+				   }
+
+- 출력
+ for(int i=0; i<menu1_result.length; i++) { 
+	System.out.println(menu1_result[i]);
+				   }
+```
